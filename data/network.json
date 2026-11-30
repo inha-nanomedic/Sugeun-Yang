@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-23T21:01:03.523106+00:00",
+  "fetched_at": "2026-11-30T22:12:40.889195+00:00",
   "person": {
     "openalex_id": "A5042254280",
     "name": "Su-Geun Yang",
@@ -7,7 +7,7 @@
   },
   "totals": {
     "works": 90,
-    "co_authors": 293,
+    "co_authors": 290,
     "institutions": 59,
     "countries": 11
   },
@@ -27,6 +27,20 @@
       "is_external": false
     },
     {
+      "id": "https://openalex.org/A5067328906",
+      "name": "Kun Na",
+      "orcid": "https://orcid.org/0000-0002-9629-0289",
+      "papers": 13,
+      "first_year": 2010,
+      "last_year": 2019,
+      "institution_ids": [
+        "https://openalex.org/I139264467",
+        "https://openalex.org/I191879574",
+        "https://openalex.org/I87111246"
+      ],
+      "is_external": false
+    },
+    {
       "id": "https://openalex.org/A5056376298",
       "name": "Zheyu Shen",
       "orcid": "https://orcid.org/0000-0002-0350-375X",
@@ -40,20 +54,6 @@
         "https://openalex.org/I58200834"
       ],
       "is_external": true
-    },
-    {
-      "id": "https://openalex.org/A5067328906",
-      "name": "Kun Na",
-      "orcid": "https://orcid.org/0000-0002-9629-0289",
-      "papers": 12,
-      "first_year": 2010,
-      "last_year": 2019,
-      "institution_ids": [
-        "https://openalex.org/I139264467",
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I87111246"
-      ],
-      "is_external": false
     },
     {
       "id": "https://openalex.org/A5072803749",
@@ -96,6 +96,19 @@
       "is_external": false
     },
     {
+      "id": "https://openalex.org/A5090977989",
+      "name": "Hye Jin Yoo",
+      "orcid": "https://orcid.org/0000-0003-2075-0426",
+      "papers": 7,
+      "first_year": 2023,
+      "last_year": 2026,
+      "institution_ids": [
+        "https://openalex.org/I191879574",
+        "https://openalex.org/I4210153373"
+      ],
+      "is_external": false
+    },
+    {
       "id": "https://openalex.org/A5027421966",
       "name": "Jie Feng",
       "orcid": "https://orcid.org/0000-0002-2690-429X",
@@ -132,19 +145,6 @@
         "https://openalex.org/I39534123"
       ],
       "is_external": true
-    },
-    {
-      "id": "https://openalex.org/A5090977989",
-      "name": "Hye Jin Yoo",
-      "orcid": "https://orcid.org/0000-0003-2075-0426",
-      "papers": 6,
-      "first_year": 2023,
-      "last_year": 2025,
-      "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
-      ],
-      "is_external": false
     },
     {
       "id": "https://openalex.org/A5100776690",
@@ -386,6 +386,18 @@
       "is_external": true
     },
     {
+      "id": "https://openalex.org/A5060729105",
+      "name": "Dahee Ryu",
+      "orcid": "https://orcid.org/0009-0000-3437-0956",
+      "papers": 3,
+      "first_year": 2025,
+      "last_year": 2025,
+      "institution_ids": [
+        "https://openalex.org/I191879574"
+      ],
+      "is_external": false
+    },
+    {
       "id": "https://openalex.org/A5112599360",
       "name": "Don Haeng Lee",
       "orcid": null,
@@ -421,6 +433,18 @@
       "institution_ids": [
         "https://openalex.org/I139264467",
         "https://openalex.org/I4210090248"
+      ],
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/A5076965588",
+      "name": "Hyeon Seung Yoon",
+      "orcid": null,
+      "papers": 3,
+      "first_year": 2023,
+      "last_year": 2026,
+      "institution_ids": [
+        "https://openalex.org/I39534123"
       ],
       "is_external": true
     },
@@ -465,6 +489,19 @@
       "papers": 3,
       "first_year": 2016,
       "last_year": 2021,
+      "institution_ids": [
+        "https://openalex.org/I191879574",
+        "https://openalex.org/I4210153373"
+      ],
+      "is_external": false
+    },
+    {
+      "id": "https://openalex.org/A5069836237",
+      "name": "Ngoc-Thuan Truong",
+      "orcid": "https://orcid.org/0000-0001-7568-2091",
+      "papers": 3,
+      "first_year": 2023,
+      "last_year": 2026,
       "institution_ids": [
         "https://openalex.org/I191879574",
         "https://openalex.org/I4210153373"
@@ -625,18 +662,6 @@
       "is_external": false
     },
     {
-      "id": "https://openalex.org/A5060729105",
-      "name": "Dahee Ryu",
-      "orcid": "https://orcid.org/0009-0000-3437-0956",
-      "papers": 2,
-      "first_year": 2025,
-      "last_year": 2025,
-      "institution_ids": [
-        "https://openalex.org/I191879574"
-      ],
-      "is_external": false
-    },
-    {
       "id": "https://openalex.org/A5028349126",
       "name": "Daishun Ling",
       "orcid": "https://orcid.org/0000-0002-9977-0237",
@@ -712,6 +737,18 @@
       "is_external": true
     },
     {
+      "id": "https://openalex.org/A5011457874",
+      "name": "Francisco D. Yanqui-Rivera",
+      "orcid": "https://orcid.org/0000-0001-6493-5284",
+      "papers": 2,
+      "first_year": 2023,
+      "last_year": 2026,
+      "institution_ids": [
+        "https://openalex.org/I39534123"
+      ],
+      "is_external": true
+    },
+    {
       "id": "https://openalex.org/A5075034585",
       "name": "Ha Neul Lee",
       "orcid": "https://orcid.org/0009-0007-8352-4182",
@@ -740,18 +777,6 @@
       "id": "https://openalex.org/A5078506216",
       "name": "Hye Seung Nam",
       "orcid": "https://orcid.org/0000-0002-9556-8920",
-      "papers": 2,
-      "first_year": 2023,
-      "last_year": 2026,
-      "institution_ids": [
-        "https://openalex.org/I39534123"
-      ],
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/A5076965588",
-      "name": "Hyeon Seung Yoon",
-      "orcid": null,
       "papers": 2,
       "first_year": 2023,
       "last_year": 2026,
@@ -904,19 +929,6 @@
       "last_year": 2018,
       "institution_ids": [
         "https://openalex.org/I191879574"
-      ],
-      "is_external": false
-    },
-    {
-      "id": "https://openalex.org/A5069836237",
-      "name": "Ngoc-Thuan Truong",
-      "orcid": "https://orcid.org/0000-0001-7568-2091",
-      "papers": 2,
-      "first_year": 2023,
-      "last_year": 2026,
-      "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
       ],
       "is_external": false
     },
@@ -1086,6 +1098,18 @@
       "institution_ids": [
         "https://openalex.org/I139264467",
         "https://openalex.org/I2802835388"
+      ],
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/A5001773000",
+      "name": "Seungheon Shin",
+      "orcid": "https://orcid.org/0000-0001-9193-6178",
+      "papers": 2,
+      "first_year": 2023,
+      "last_year": 2026,
+      "institution_ids": [
+        "https://openalex.org/I39534123"
       ],
       "is_external": true
     },
@@ -1586,30 +1610,6 @@
       "is_external": true
     },
     {
-      "id": "https://openalex.org/A5036197835",
-      "name": "Francisco D. Yanqui-Rivera",
-      "orcid": null,
-      "papers": 1,
-      "first_year": 2023,
-      "last_year": 2023,
-      "institution_ids": [
-        "https://openalex.org/I39534123"
-      ],
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/A5011457874",
-      "name": "Francisco Yanqui-Rivera",
-      "orcid": "https://orcid.org/0000-0001-6493-5284",
-      "papers": 1,
-      "first_year": 2026,
-      "last_year": 2026,
-      "institution_ids": [
-        "https://openalex.org/I39534123"
-      ],
-      "is_external": true
-    },
-    {
       "id": "https://openalex.org/A5090843485",
       "name": "Fude Cui",
       "orcid": "https://orcid.org/0000-0002-3389-0455",
@@ -1766,30 +1766,6 @@
       "last_year": 2022,
       "institution_ids": [
         "https://openalex.org/I177733328"
-      ],
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/A5139108936",
-      "name": "Hye-Jin Yoo",
-      "orcid": null,
-      "papers": 1,
-      "first_year": 2026,
-      "last_year": 2026,
-      "institution_ids": [
-        "https://openalex.org/I191879574"
-      ],
-      "is_external": false
-    },
-    {
-      "id": "https://openalex.org/A5162002643",
-      "name": "Hyeon-Seung Yoon",
-      "orcid": "https://orcid.org/0000-0003-3819-9118",
-      "papers": 1,
-      "first_year": 2025,
-      "last_year": 2025,
-      "institution_ids": [
-        "https://openalex.org/I39534123"
       ],
       "is_external": true
     },
@@ -2333,18 +2309,6 @@
       "is_external": true
     },
     {
-      "id": "https://openalex.org/A5035300994",
-      "name": "K. Na",
-      "orcid": null,
-      "papers": 1,
-      "first_year": 2012,
-      "last_year": 2012,
-      "institution_ids": [
-        "https://openalex.org/I87111246"
-      ],
-      "is_external": true
-    },
-    {
       "id": "https://openalex.org/A5070954170",
       "name": "Khanittha Ponsanti",
       "orcid": null,
@@ -2659,6 +2623,19 @@
       "is_external": true
     },
     {
+      "id": "https://openalex.org/A5121527869",
+      "name": "Minh Quan Pham",
+      "orcid": "https://orcid.org/0000-0001-6922-1627",
+      "papers": 1,
+      "first_year": 2022,
+      "last_year": 2022,
+      "institution_ids": [
+        "https://openalex.org/I4405269321",
+        "https://openalex.org/I70349855"
+      ],
+      "is_external": true
+    },
+    {
       "id": "https://openalex.org/A5100328552",
       "name": "Minkyung Kim",
       "orcid": "https://orcid.org/0000-0001-5229-4520",
@@ -2965,18 +2942,6 @@
       "first_year": 2020,
       "last_year": 2020,
       "institution_ids": [],
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/A5001773000",
-      "name": "Seungheon Shin",
-      "orcid": "https://orcid.org/0000-0001-9193-6178",
-      "papers": 1,
-      "first_year": 2026,
-      "last_year": 2026,
-      "institution_ids": [
-        "https://openalex.org/I39534123"
-      ],
       "is_external": true
     },
     {
@@ -3403,9 +3368,9 @@
       "is_external": true
     },
     {
-      "id": "https://openalex.org/A5101207450",
+      "id": "https://openalex.org/A5034983215",
       "name": "Yikai Xu",
-      "orcid": "https://orcid.org/0009-0001-2519-3123",
+      "orcid": "https://orcid.org/0000-0002-6296-2729",
       "papers": 1,
       "first_year": 2023,
       "last_year": 2023,
@@ -3416,9 +3381,9 @@
       "is_external": true
     },
     {
-      "id": "https://openalex.org/A5034983215",
+      "id": "https://openalex.org/A5101207450",
       "name": "Yikai Xu",
-      "orcid": "https://orcid.org/0000-0002-6296-2729",
+      "orcid": "https://orcid.org/0009-0001-2519-3123",
       "papers": 1,
       "first_year": 2023,
       "last_year": 2023,
@@ -3603,7 +3568,7 @@
       "name": "Inha University",
       "country": "KR",
       "type": "education",
-      "papers": 195,
+      "papers": 197,
       "is_external": false
     },
     {
@@ -3651,7 +3616,7 @@
       "name": "Gwangju Institute of Science and Technology",
       "country": "KR",
       "type": "education",
-      "papers": 24,
+      "papers": 25,
       "is_external": true
     },
     {
@@ -3727,6 +3692,22 @@
       "is_external": true
     },
     {
+      "id": "https://openalex.org/I4405269321",
+      "name": "Graduate University of Science and Technology",
+      "country": "VN",
+      "type": "education",
+      "papers": 4,
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I70349855",
+      "name": "Vietnam Academy of Science and Technology",
+      "country": "VN",
+      "type": "government",
+      "papers": 4,
+      "is_external": true
+    },
+    {
       "id": "https://openalex.org/I69094615",
       "name": "Universidad San Francisco de Quito",
       "country": "EC",
@@ -3751,18 +3732,10 @@
       "is_external": true
     },
     {
-      "id": "https://openalex.org/I4405269321",
-      "name": "Graduate University of Science and Technology",
-      "country": "VN",
+      "id": "https://openalex.org/I12832649",
+      "name": "Gachon University",
+      "country": "KR",
       "type": "education",
-      "papers": 3,
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/I70349855",
-      "name": "Vietnam Academy of Science and Technology",
-      "country": "VN",
-      "type": "government",
       "papers": 3,
       "is_external": true
     },
@@ -3771,14 +3744,6 @@
       "name": "Korea Research Institute of Chemical Technology",
       "country": "KR",
       "type": "facility",
-      "papers": 3,
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/I12832649",
-      "name": "Gachon University",
-      "country": "KR",
-      "type": "education",
       "papers": 3,
       "is_external": true
     },
@@ -3799,18 +3764,18 @@
       "is_external": true
     },
     {
-      "id": "https://openalex.org/I55240360",
-      "name": "Yeungnam University",
-      "country": "KR",
-      "type": "education",
-      "papers": 3,
-      "is_external": true
-    },
-    {
       "id": "https://openalex.org/I47141704",
       "name": "Daewoong Pharmaceutical (South Korea)",
       "country": "KR",
       "type": "company",
+      "papers": 3,
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I55240360",
+      "name": "Yeungnam University",
+      "country": "KR",
+      "type": "education",
       "papers": 3,
       "is_external": true
     },
@@ -3831,10 +3796,10 @@
       "is_external": true
     },
     {
-      "id": "https://openalex.org/I180585399",
-      "name": "Dalian Institute of Chemical Physics",
-      "country": "CN",
-      "type": "facility",
+      "id": "https://openalex.org/I4210101755",
+      "name": "Taewoong Medical (South Korea)",
+      "country": "KR",
+      "type": "company",
       "papers": 2,
       "is_external": true
     },
@@ -3843,14 +3808,6 @@
       "name": "Korea Atomic Energy Research Institute",
       "country": "KR",
       "type": "facility",
-      "papers": 2,
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/I4210101755",
-      "name": "Taewoong Medical (South Korea)",
-      "country": "KR",
-      "type": "company",
       "papers": 2,
       "is_external": true
     },
@@ -3879,6 +3836,14 @@
       "is_external": true
     },
     {
+      "id": "https://openalex.org/I180585399",
+      "name": "Dalian Institute of Chemical Physics",
+      "country": "CN",
+      "type": "facility",
+      "papers": 2,
+      "is_external": true
+    },
+    {
       "id": "https://openalex.org/I165932596",
       "name": "National University of Singapore",
       "country": "SG",
@@ -3899,30 +3864,6 @@
       "name": "National Center for Genetic Engineering and Biotechnology",
       "country": "TH",
       "type": "facility",
-      "papers": 1,
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/I4389425394",
-      "name": "Institute for Tropical Technology",
-      "country": "VN",
-      "type": "government",
-      "papers": 1,
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/I4210110060",
-      "name": "Kamphaeng Phet Rajabhat University",
-      "country": "TH",
-      "type": "education",
-      "papers": 1,
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/I24541011",
-      "name": "Soonchunhyang University",
-      "country": "KR",
-      "type": "education",
       "papers": 1,
       "is_external": true
     },
@@ -3975,6 +3916,14 @@
       "is_external": true
     },
     {
+      "id": "https://openalex.org/I24541011",
+      "name": "Soonchunhyang University",
+      "country": "KR",
+      "type": "education",
+      "papers": 1,
+      "is_external": true
+    },
+    {
       "id": "https://openalex.org/I4210153049",
       "name": "Vidyasirimedhi Institute of Science and Technology",
       "country": "TH",
@@ -3987,6 +3936,62 @@
       "name": "Duy Tan University",
       "country": "VN",
       "type": "education",
+      "papers": 1,
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I4210148737",
+      "name": "CHA University",
+      "country": "KR",
+      "type": "education",
+      "papers": 1,
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I4210093716",
+      "name": "Korea Polar Research Institute",
+      "country": "KR",
+      "type": "facility",
+      "papers": 1,
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I146824383",
+      "name": "Hallym University",
+      "country": "KR",
+      "type": "education",
+      "papers": 1,
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I4210094082",
+      "name": "Hallym University Kangnam Sacred Heart Hospital",
+      "country": "KR",
+      "type": "healthcare",
+      "papers": 1,
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I4405280323",
+      "name": "Zhangzhou Health Vocational College",
+      "country": "CN",
+      "type": "education",
+      "papers": 1,
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I4210110060",
+      "name": "Kamphaeng Phet Rajabhat University",
+      "country": "TH",
+      "type": "education",
+      "papers": 1,
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I4389425394",
+      "name": "Institute for Tropical Technology",
+      "country": "VN",
+      "type": "government",
       "papers": 1,
       "is_external": true
     },
@@ -4015,49 +4020,9 @@
       "is_external": true
     },
     {
-      "id": "https://openalex.org/I4210148737",
-      "name": "CHA University",
-      "country": "KR",
-      "type": "education",
-      "papers": 1,
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/I146824383",
-      "name": "Hallym University",
-      "country": "KR",
-      "type": "education",
-      "papers": 1,
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/I4210094082",
-      "name": "Hallym University Kangnam Sacred Heart Hospital",
-      "country": "KR",
-      "type": "healthcare",
-      "papers": 1,
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/I4210093716",
-      "name": "Korea Polar Research Institute",
-      "country": "KR",
-      "type": "facility",
-      "papers": 1,
-      "is_external": true
-    },
-    {
       "id": "https://openalex.org/I4575257",
       "name": "Hanyang University",
       "country": "KR",
-      "type": "education",
-      "papers": 1,
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/I4405280323",
-      "name": "Zhangzhou Health Vocational College",
-      "country": "CN",
       "type": "education",
       "papers": 1,
       "is_external": true
@@ -4072,10 +4037,10 @@
     }
   ],
   "country_counts": {
-    "KR": 424,
+    "KR": 427,
     "CN": 142,
     "TH": 32,
-    "VN": 26,
+    "VN": 28,
     "EC": 4,
     "US": 3,
     "SG": 1,
@@ -4115,18 +4080,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3214688329",
-      "year": 2021,
-      "title": "The effects of real and simulated microgravity on cellular mitochondrial function",
-      "doi": "https://doi.org/10.1038/s41526-021-00171-7",
-      "venue": "npj Microgravity",
-      "co_author_ids": [
-        "https://openalex.org/A5101584982",
-        "https://openalex.org/A5074836679",
-        "https://openalex.org/A5101431040"
-      ]
-    },
-    {
       "id": "https://openalex.org/W2158419925",
       "year": 2011,
       "title": "Multiple‐Interaction Ligands Inspired by Mussel Adhesive Protein: Synthesis of Highly Stable and Biocompatible Nanoparticles",
@@ -4142,6 +4095,23 @@
         "https://openalex.org/A5067997284",
         "https://openalex.org/A5067328906",
         "https://openalex.org/A5025901845"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2075592400",
+      "year": 2008,
+      "title": "Lung-Specific Delivery of Paclitaxel by Chitosan-Modified PLGA Nanoparticles Via Transient Formation of Microaggregates",
+      "doi": "https://doi.org/10.1002/jps.21487",
+      "venue": "Journal of Pharmaceutical Sciences",
+      "co_author_ids": [
+        "https://openalex.org/A5011346350",
+        "https://openalex.org/A5039386992",
+        "https://openalex.org/A5090843485",
+        "https://openalex.org/A5109787673",
+        "https://openalex.org/A5081852574",
+        "https://openalex.org/A5078895940",
+        "https://openalex.org/A5012894904",
+        "https://openalex.org/A5091547688"
       ]
     },
     {
@@ -4172,19 +4142,6 @@
         "https://openalex.org/A5103031048",
         "https://openalex.org/A5100380295",
         "https://openalex.org/A5101891722",
-        "https://openalex.org/A5056376298"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4385997153",
-      "year": 2023,
-      "title": "Exceedingly Small Magnetic Iron Oxide Nanoparticles for T1‐Weighted Magnetic Resonance Imaging and Imaging‐Guided Therapy of Tumors",
-      "doi": "https://doi.org/10.1002/smll.202302856",
-      "venue": "Small",
-      "co_author_ids": [
-        "https://openalex.org/A5100697694",
-        "https://openalex.org/A5027421966",
-        "https://openalex.org/A5101207450",
         "https://openalex.org/A5056376298"
       ]
     },
@@ -4234,20 +4191,15 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2075592400",
-      "year": 2008,
-      "title": "Lung-Specific Delivery of Paclitaxel by Chitosan-Modified PLGA Nanoparticles Via Transient Formation of Microaggregates",
-      "doi": "https://doi.org/10.1002/jps.21487",
-      "venue": "Journal of Pharmaceutical Sciences",
+      "id": "https://openalex.org/W3214688329",
+      "year": 2021,
+      "title": "The effects of real and simulated microgravity on cellular mitochondrial function",
+      "doi": "https://doi.org/10.1038/s41526-021-00171-7",
+      "venue": "npj Microgravity",
       "co_author_ids": [
-        "https://openalex.org/A5011346350",
-        "https://openalex.org/A5039386992",
-        "https://openalex.org/A5090843485",
-        "https://openalex.org/A5109787673",
-        "https://openalex.org/A5081852574",
-        "https://openalex.org/A5078895940",
-        "https://openalex.org/A5012894904",
-        "https://openalex.org/A5091547688"
+        "https://openalex.org/A5101584982",
+        "https://openalex.org/A5074836679",
+        "https://openalex.org/A5101431040"
       ]
     },
     {
@@ -4262,6 +4214,19 @@
         "https://openalex.org/A5100406465",
         "https://openalex.org/A5100713156",
         "https://openalex.org/A5059048351"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4385997153",
+      "year": 2023,
+      "title": "Exceedingly Small Magnetic Iron Oxide Nanoparticles for T1‐Weighted Magnetic Resonance Imaging and Imaging‐Guided Therapy of Tumors",
+      "doi": "https://doi.org/10.1002/smll.202302856",
+      "venue": "Small",
+      "co_author_ids": [
+        "https://openalex.org/A5100697694",
+        "https://openalex.org/A5027421966",
+        "https://openalex.org/A5101207450",
+        "https://openalex.org/A5056376298"
       ]
     },
     {
@@ -4286,57 +4251,6 @@
         "https://openalex.org/A5068801955",
         "https://openalex.org/A5100776694",
         "https://openalex.org/A5080095186"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2074993966",
-      "year": 2012,
-      "title": "Polymeric nanocapsules with SEDDS oil-core for the controlled and enhanced oral absorption of cyclosporine",
-      "doi": "https://doi.org/10.1016/j.ijpharm.2012.10.018",
-      "venue": "International Journal of Pharmaceutics",
-      "co_author_ids": [
-        "https://openalex.org/A5026109191",
-        "https://openalex.org/A5103094220"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1417694865",
-      "year": 2015,
-      "title": "A novel Trojan-horse targeting strategy to reduce the non-specific uptake of nanocarriers by non-cancerous cells",
-      "doi": "https://doi.org/10.1016/j.biomaterials.2015.08.022",
-      "venue": "Biomaterials",
-      "co_author_ids": [
-        "https://openalex.org/A5056376298",
-        "https://openalex.org/A5100658092",
-        "https://openalex.org/A5077675757",
-        "https://openalex.org/A5045719320",
-        "https://openalex.org/A5021734365",
-        "https://openalex.org/A5021213624"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1985722085",
-      "year": 2012,
-      "title": "Gemcitabine-releasing polymeric films for covered self-expandable metallic stent in treatment of gastrointestinal cancer",
-      "doi": "https://doi.org/10.1016/j.ijpharm.2012.02.016",
-      "venue": "International Journal of Pharmaceutics",
-      "co_author_ids": [
-        "https://openalex.org/A5109836236",
-        "https://openalex.org/A5067328906"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2899859864",
-      "year": 2018,
-      "title": "Dopa-Empowered Schiff Base Forming Alginate Hydrogel Glue for Rapid Hemostatic Control",
-      "doi": "https://doi.org/10.1007/s13233-019-7026-3",
-      "venue": "Macromolecular Research",
-      "co_author_ids": [
-        "https://openalex.org/A5057853707",
-        "https://openalex.org/A5100776690",
-        "https://openalex.org/A5128208756",
-        "https://openalex.org/A5042100124",
-        "https://openalex.org/A5000379559"
       ]
     },
     {
@@ -4370,21 +4284,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4312223600",
-      "year": 2022,
-      "title": "Improved cancer immunotherapy strategies by nanomedicine",
-      "doi": "https://doi.org/10.1002/wnan.1873",
-      "venue": "Wiley Interdisciplinary Reviews Nanomedicine and Nanobiotechnology",
-      "co_author_ids": [
-        "https://openalex.org/A5065762239",
-        "https://openalex.org/A5027421966",
-        "https://openalex.org/A5033483823",
-        "https://openalex.org/A5035108718",
-        "https://openalex.org/A5101891722",
-        "https://openalex.org/A5056376298"
-      ]
-    },
-    {
       "id": "https://openalex.org/W4386989004",
       "year": 2023,
       "title": "Ultrasmall Self-Cascade AuNP@FeS Nanozyme for H2S-Amplified Ferroptosis Therapy",
@@ -4398,20 +4297,6 @@
         "https://openalex.org/A5080928023",
         "https://openalex.org/A5061930268",
         "https://openalex.org/A5056376298"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2929385389",
-      "year": 2019,
-      "title": "Safety Evaluation of Paclitaxel-Eluting Biliary Metal Stent with Sodium Caprate in Porcine Biliary Tract",
-      "doi": "https://doi.org/10.5009/gnl18454",
-      "venue": "Gut and Liver",
-      "co_author_ids": [
-        "https://openalex.org/A5025219406",
-        "https://openalex.org/A5076820793",
-        "https://openalex.org/A5072803749",
-        "https://openalex.org/A5067328906",
-        "https://openalex.org/A5074471138"
       ]
     },
     {
@@ -4452,79 +4337,21 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4290989580",
-      "year": 2022,
-      "title": "Anti-multiple myeloma potential of resynthesized belinostat derivatives: an experimental study on cytotoxic activity, drug combination, and docking studies",
-      "doi": "https://doi.org/10.1039/d2ra01969h",
-      "venue": "RSC Advances",
+      "id": "https://openalex.org/W1971609024",
+      "year": 2012,
+      "title": "Porcine feasibility and safety study of a new paclitaxel-eluting biliary stent with a Pluronic-containing membrane",
+      "doi": "https://doi.org/10.1055/s-0032-1309881",
+      "venue": "Endoscopy",
       "co_author_ids": [
-        "https://openalex.org/A5027387390",
-        "https://openalex.org/A5048216686",
-        "https://openalex.org/A5100658917",
-        "https://openalex.org/A5077807093",
-        "https://openalex.org/A5006085063",
-        "https://openalex.org/A5078615245",
-        "https://openalex.org/A5022604421",
-        "https://openalex.org/A5064657974",
-        "https://openalex.org/A5024433704",
-        "https://openalex.org/A5017936915"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4403734307",
-      "year": 2024,
-      "title": "Synthesis of Silver Nanoparticles and Gold Nanoparticles Used as Biosensors for the Detection of Human Serum Albumin-Diagnosed Kidney Disease",
-      "doi": "https://doi.org/10.3390/ph17111421",
-      "venue": "Pharmaceuticals",
-      "co_author_ids": [
-        "https://openalex.org/A5114395769",
-        "https://openalex.org/A5114395770",
-        "https://openalex.org/A5070954170",
-        "https://openalex.org/A5076292212",
-        "https://openalex.org/A5040852795",
-        "https://openalex.org/A5072739029",
-        "https://openalex.org/A5052029602",
-        "https://openalex.org/A5063227694",
-        "https://openalex.org/A5086734944",
-        "https://openalex.org/A5041020388"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4410490295",
-      "year": 2025,
-      "title": "Autophagy-Regulating, Photothermal Polydopamine-Coated, and Photodynamic Zirconium/Porphyrin-Framed Metal–Organic Frameworks for Enhanced Doxorubicin Therapy in Colon Cancer",
-      "doi": "https://doi.org/10.34133/bmr.0218",
-      "venue": "Biomaterials Research",
-      "co_author_ids": [
-        "https://openalex.org/A5101949860",
-        "https://openalex.org/A5073268890",
-        "https://openalex.org/A5042100124",
-        "https://openalex.org/A5052029602",
-        "https://openalex.org/A5074836679",
-        "https://openalex.org/A5102941983",
-        "https://openalex.org/A5038422196",
-        "https://openalex.org/A5056376298",
-        "https://openalex.org/A5091275236",
-        "https://openalex.org/A5014280112"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4324278770",
-      "year": 2023,
-      "title": "Novel histone deacetylase 6 inhibitors using benzimidazole as caps for cancer treatment",
-      "doi": "https://doi.org/10.1039/d2nj05731j",
-      "venue": "New Journal of Chemistry",
-      "co_author_ids": [
-        "https://openalex.org/A5100771694",
-        "https://openalex.org/A5078615245",
-        "https://openalex.org/A5010458646",
-        "https://openalex.org/A5048216686",
-        "https://openalex.org/A5051742735",
-        "https://openalex.org/A5001108337",
-        "https://openalex.org/A5100658917",
-        "https://openalex.org/A5044522095",
-        "https://openalex.org/A5068478889",
-        "https://openalex.org/A5090977989"
+        "https://openalex.org/A5025219406",
+        "https://openalex.org/A5005358526",
+        "https://openalex.org/A5055310910",
+        "https://openalex.org/A5109360824",
+        "https://openalex.org/A5074471138",
+        "https://openalex.org/A5067328906",
+        "https://openalex.org/A5076820793",
+        "https://openalex.org/A5009690203",
+        "https://openalex.org/A5009690203"
       ]
     },
     {
@@ -4539,24 +4366,6 @@
         "https://openalex.org/A5100322285",
         "https://openalex.org/A5067328906",
         "https://openalex.org/A5091547688"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1971609024",
-      "year": 2012,
-      "title": "Porcine feasibility and safety study of a new paclitaxel-eluting biliary stent with a Pluronic-containing membrane",
-      "doi": "https://doi.org/10.1055/s-0032-1309881",
-      "venue": "Endoscopy",
-      "co_author_ids": [
-        "https://openalex.org/A5025219406",
-        "https://openalex.org/A5005358526",
-        "https://openalex.org/A5055310910",
-        "https://openalex.org/A5109360824",
-        "https://openalex.org/A5074471138",
-        "https://openalex.org/A5035300994",
-        "https://openalex.org/A5076820793",
-        "https://openalex.org/A5009690203",
-        "https://openalex.org/A5009690203"
       ]
     },
     {
@@ -4619,34 +4428,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2007530036",
-      "year": 2013,
-      "title": "Endoscopic application of EGF-chitosan hydrogel for precipitated healing of GI peptic ulcers and mucosectomy-induced ulcers",
-      "doi": "https://doi.org/10.1007/s10856-013-5088-x",
-      "venue": "Journal of Materials Science Materials in Medicine",
-      "co_author_ids": [
-        "https://openalex.org/A5053188549",
-        "https://openalex.org/A5011304851",
-        "https://openalex.org/A5054404752",
-        "https://openalex.org/A5085029096",
-        "https://openalex.org/A5072803749"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3093381001",
-      "year": 2020,
-      "title": "T1-Positive Mn2+-Doped Multi-Stimuli Responsive poly(L-DOPA) Nanoparticles for Photothermal and Photodynamic Combination Cancer Therapy",
-      "doi": "https://doi.org/10.3390/biomedicines8100417",
-      "venue": "Biomedicines",
-      "co_author_ids": [
-        "https://openalex.org/A5022690335",
-        "https://openalex.org/A5000379559",
-        "https://openalex.org/A5052464008",
-        "https://openalex.org/A5042100124",
-        "https://openalex.org/A5080095186"
-      ]
-    },
-    {
       "id": "https://openalex.org/W2055701749",
       "year": 2013,
       "title": "Photo-cured PMMA/PEI core/shell nanoparticles surface-modified with Gd–DTPA for T1 MR imaging",
@@ -4656,22 +4437,6 @@
         "https://openalex.org/A5084550600",
         "https://openalex.org/A5112599360",
         "https://openalex.org/A5044550703"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2227446639",
-      "year": 2016,
-      "title": "Enhanced conjugation stability and blood circulation time of macromolecular gadolinium-DTPA contrast agent",
-      "doi": "https://doi.org/10.1016/j.msec.2016.01.008",
-      "venue": "Materials Science and Engineering C",
-      "co_author_ids": [
-        "https://openalex.org/A5052029602",
-        "https://openalex.org/A5067328906",
-        "https://openalex.org/A5008782184",
-        "https://openalex.org/A5056376298",
-        "https://openalex.org/A5112483953",
-        "https://openalex.org/A5075061660",
-        "https://openalex.org/A5112599360"
       ]
     },
     {
@@ -4736,6 +4501,26 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4410490295",
+      "year": 2025,
+      "title": "Autophagy-Regulating, Photothermal Polydopamine-Coated, and Photodynamic Zirconium/Porphyrin-Framed Metal–Organic Frameworks for Enhanced Doxorubicin Therapy in Colon Cancer",
+      "doi": "https://doi.org/10.34133/bmr.0218",
+      "venue": "Biomaterials Research",
+      "co_author_ids": [
+        "https://openalex.org/A5101949860",
+        "https://openalex.org/A5073268890",
+        "https://openalex.org/A5042100124",
+        "https://openalex.org/A5052029602",
+        "https://openalex.org/A5074836679",
+        "https://openalex.org/A5060729105",
+        "https://openalex.org/A5102941983",
+        "https://openalex.org/A5038422196",
+        "https://openalex.org/A5056376298",
+        "https://openalex.org/A5091275236",
+        "https://openalex.org/A5014280112"
+      ]
+    },
+    {
       "id": "https://openalex.org/W4220868673",
       "year": 2022,
       "title": "Enhanced thermodynamic, pharmacokinetic and theranostic properties of polymeric micelles via hydrophobic core-clustering of superparamagnetic iron oxide nanoparticles",
@@ -4761,33 +4546,22 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4394821614",
-      "year": 2024,
-      "title": "The Induction of Combined Hyperthermal Ablation Effect of Irreversible Electroporation with Polydopamine Nanoparticle-Coated Electrodes",
-      "doi": "https://doi.org/10.3390/ijms25084317",
-      "venue": "International Journal of Molecular Sciences",
+      "id": "https://openalex.org/W4324278770",
+      "year": 2023,
+      "title": "Novel histone deacetylase 6 inhibitors using benzimidazole as caps for cancer treatment",
+      "doi": "https://doi.org/10.1039/d2nj05731j",
+      "venue": "New Journal of Chemistry",
       "co_author_ids": [
-        "https://openalex.org/A5102649056",
-        "https://openalex.org/A5042100124",
-        "https://openalex.org/A5052029602",
-        "https://openalex.org/A5041020388",
-        "https://openalex.org/A5086734944",
-        "https://openalex.org/A5076820793",
+        "https://openalex.org/A5100771694",
+        "https://openalex.org/A5078615245",
+        "https://openalex.org/A5010458646",
+        "https://openalex.org/A5048216686",
+        "https://openalex.org/A5051742735",
+        "https://openalex.org/A5001108337",
+        "https://openalex.org/A5100658917",
+        "https://openalex.org/A5044522095",
+        "https://openalex.org/A5068478889",
         "https://openalex.org/A5090977989"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2778631507",
-      "year": 2017,
-      "title": "Prevention of tracheal inflammation and fibrosis using nitinol stent coated with doxycycline",
-      "doi": "https://doi.org/10.1002/lary.27028",
-      "venue": "The Laryngoscope",
-      "co_author_ids": [
-        "https://openalex.org/A5055385392",
-        "https://openalex.org/A5025181344",
-        "https://openalex.org/A5100462865",
-        "https://openalex.org/A5101634566",
-        "https://openalex.org/A5042826784"
       ]
     },
     {
@@ -4854,21 +4628,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4387630748",
-      "year": 2023,
-      "title": "Facile synthesis of multi-stimuli responsive biocompatible trimethyl chitosan-based nanogel as potential nanocarrier for photothermal chemotherapy",
-      "doi": "https://doi.org/10.1016/j.scp.2023.101290",
-      "venue": "Sustainable Chemistry and Pharmacy",
-      "co_author_ids": [
-        "https://openalex.org/A5079783706",
-        "https://openalex.org/A5044550703",
-        "https://openalex.org/A5061019019",
-        "https://openalex.org/A5053010588",
-        "https://openalex.org/A5112419946",
-        "https://openalex.org/A5052029602"
-      ]
-    },
-    {
       "id": "https://openalex.org/W4401419630",
       "year": 2024,
       "title": "Enhanced oral bioavailability of megestrol acetate via polymer-hybridized solid lipid nanoparticles using ultrasonic nebulization method",
@@ -4877,33 +4636,29 @@
       "co_author_ids": []
     },
     {
-      "id": "https://openalex.org/W3186147107",
-      "year": 2021,
-      "title": "Retinoic acid‐conjugated chitosan/manganese porphyrin ionic‐complex nanoparticles for improved T1 contrast MR imaging of hepatic fibrosis",
-      "doi": "https://doi.org/10.1002/jbm.b.34914",
-      "venue": "Journal of Biomedical Materials Research Part B Applied Biomaterials",
+      "id": "https://openalex.org/W2074993966",
+      "year": 2012,
+      "title": "Polymeric nanocapsules with SEDDS oil-core for the controlled and enhanced oral absorption of cyclosporine",
+      "doi": "https://doi.org/10.1016/j.ijpharm.2012.10.018",
+      "venue": "International Journal of Pharmaceutics",
       "co_author_ids": [
-        "https://openalex.org/A5052510031"
+        "https://openalex.org/A5026109191",
+        "https://openalex.org/A5103094220"
       ]
     },
     {
-      "id": "https://openalex.org/W4413138024",
-      "year": 2025,
-      "title": "Cellular changes in an in vitro neural circuit system under simulated microgravity",
-      "doi": "https://doi.org/10.1016/j.actbio.2025.08.023",
-      "venue": "Acta Biomaterialia",
+      "id": "https://openalex.org/W1417694865",
+      "year": 2015,
+      "title": "A novel Trojan-horse targeting strategy to reduce the non-specific uptake of nanocarriers by non-cancerous cells",
+      "doi": "https://doi.org/10.1016/j.biomaterials.2015.08.022",
+      "venue": "Biomaterials",
       "co_author_ids": [
-        "https://openalex.org/A5060729105",
-        "https://openalex.org/A5100607746",
-        "https://openalex.org/A5101314641",
-        "https://openalex.org/A5108906866",
-        "https://openalex.org/A5029641606",
-        "https://openalex.org/A5162002643",
-        "https://openalex.org/A5075061660",
-        "https://openalex.org/A5109342497",
-        "https://openalex.org/A5108405380",
-        "https://openalex.org/A5090977989",
-        "https://openalex.org/A5027658078"
+        "https://openalex.org/A5056376298",
+        "https://openalex.org/A5100658092",
+        "https://openalex.org/A5077675757",
+        "https://openalex.org/A5045719320",
+        "https://openalex.org/A5021734365",
+        "https://openalex.org/A5021213624"
       ]
     },
     {
@@ -4917,25 +4672,6 @@
         "https://openalex.org/A5112499147",
         "https://openalex.org/A5100368589",
         "https://openalex.org/A5014332786"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2021375032",
-      "year": 2015,
-      "title": "Molecular Mechanism of Local Drug Delivery with Paclitaxel-Eluting Membranes in Biliary and Pancreatic Cancer: New Application for an Old Drug",
-      "doi": "https://doi.org/10.1155/2015/568981",
-      "venue": "Gastroenterology Research and Practice",
-      "co_author_ids": [
-        "https://openalex.org/A5110146094",
-        "https://openalex.org/A5025219406",
-        "https://openalex.org/A5100786531",
-        "https://openalex.org/A5110642890",
-        "https://openalex.org/A5009903231",
-        "https://openalex.org/A5101877984",
-        "https://openalex.org/A5100714319",
-        "https://openalex.org/A5109209308",
-        "https://openalex.org/A5067328906",
-        "https://openalex.org/A5072803749"
       ]
     },
     {
@@ -4967,6 +4703,309 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2021375032",
+      "year": 2015,
+      "title": "Molecular Mechanism of Local Drug Delivery with Paclitaxel-Eluting Membranes in Biliary and Pancreatic Cancer: New Application for an Old Drug",
+      "doi": "https://doi.org/10.1155/2015/568981",
+      "venue": "Gastroenterology Research and Practice",
+      "co_author_ids": [
+        "https://openalex.org/A5110146094",
+        "https://openalex.org/A5025219406",
+        "https://openalex.org/A5100786531",
+        "https://openalex.org/A5110642890",
+        "https://openalex.org/A5009903231",
+        "https://openalex.org/A5101877984",
+        "https://openalex.org/A5100714319",
+        "https://openalex.org/A5109209308",
+        "https://openalex.org/A5067328906",
+        "https://openalex.org/A5072803749"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2046556369",
+      "year": 2013,
+      "title": "Rabbit gastric ulcer models: comparison and evaluation of acetic acid-induced ulcer and mucosectomy-induced ulcer",
+      "doi": "https://doi.org/10.5625/lar.2013.29.2.96",
+      "venue": "Laboratory Animal Research",
+      "co_author_ids": [
+        "https://openalex.org/A5053188549",
+        "https://openalex.org/A5072803749"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4411966593",
+      "year": 2025,
+      "title": "KRAS mutant colon cancer-targeted induction of ferroptosis via photocatalytic activation of BiVO4-embedded silica nano with cascadic downregulation of GPX4/xCT axis",
+      "doi": "https://doi.org/10.1016/j.apsb.2025.06.024",
+      "venue": "Acta Pharmaceutica Sinica B",
+      "co_author_ids": [
+        "https://openalex.org/A5052510031",
+        "https://openalex.org/A5052029602",
+        "https://openalex.org/A5060729105",
+        "https://openalex.org/A5056376298"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1985722085",
+      "year": 2012,
+      "title": "Gemcitabine-releasing polymeric films for covered self-expandable metallic stent in treatment of gastrointestinal cancer",
+      "doi": "https://doi.org/10.1016/j.ijpharm.2012.02.016",
+      "venue": "International Journal of Pharmaceutics",
+      "co_author_ids": [
+        "https://openalex.org/A5109836236",
+        "https://openalex.org/A5067328906"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2899859864",
+      "year": 2018,
+      "title": "Dopa-Empowered Schiff Base Forming Alginate Hydrogel Glue for Rapid Hemostatic Control",
+      "doi": "https://doi.org/10.1007/s13233-019-7026-3",
+      "venue": "Macromolecular Research",
+      "co_author_ids": [
+        "https://openalex.org/A5057853707",
+        "https://openalex.org/A5100776690",
+        "https://openalex.org/A5128208756",
+        "https://openalex.org/A5042100124",
+        "https://openalex.org/A5000379559"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4312223600",
+      "year": 2022,
+      "title": "Improved cancer immunotherapy strategies by nanomedicine",
+      "doi": "https://doi.org/10.1002/wnan.1873",
+      "venue": "Wiley Interdisciplinary Reviews Nanomedicine and Nanobiotechnology",
+      "co_author_ids": [
+        "https://openalex.org/A5065762239",
+        "https://openalex.org/A5027421966",
+        "https://openalex.org/A5033483823",
+        "https://openalex.org/A5035108718",
+        "https://openalex.org/A5101891722",
+        "https://openalex.org/A5056376298"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4403734307",
+      "year": 2024,
+      "title": "Synthesis of Silver Nanoparticles and Gold Nanoparticles Used as Biosensors for the Detection of Human Serum Albumin-Diagnosed Kidney Disease",
+      "doi": "https://doi.org/10.3390/ph17111421",
+      "venue": "Pharmaceuticals",
+      "co_author_ids": [
+        "https://openalex.org/A5114395769",
+        "https://openalex.org/A5114395770",
+        "https://openalex.org/A5070954170",
+        "https://openalex.org/A5076292212",
+        "https://openalex.org/A5040852795",
+        "https://openalex.org/A5072739029",
+        "https://openalex.org/A5052029602",
+        "https://openalex.org/A5063227694",
+        "https://openalex.org/A5086734944",
+        "https://openalex.org/A5041020388"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4413271926",
+      "year": 2025,
+      "title": "Cholesterol-Conjugated Polyion Complex Nanoparticles for Combination Delivery of Hydrophobic Paclitaxel and Hydrophilic miR-34a for Colon Cancer Therapy",
+      "doi": "https://doi.org/10.3390/ijms26167965",
+      "venue": "International Journal of Molecular Sciences",
+      "co_author_ids": [
+        "https://openalex.org/A5085277476",
+        "https://openalex.org/A5090977989",
+        "https://openalex.org/A5051742735",
+        "https://openalex.org/A5041020388",
+        "https://openalex.org/A5086734944",
+        "https://openalex.org/A5044987510",
+        "https://openalex.org/A5076820793",
+        "https://openalex.org/A5101949860"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2007530036",
+      "year": 2013,
+      "title": "Endoscopic application of EGF-chitosan hydrogel for precipitated healing of GI peptic ulcers and mucosectomy-induced ulcers",
+      "doi": "https://doi.org/10.1007/s10856-013-5088-x",
+      "venue": "Journal of Materials Science Materials in Medicine",
+      "co_author_ids": [
+        "https://openalex.org/A5053188549",
+        "https://openalex.org/A5011304851",
+        "https://openalex.org/A5054404752",
+        "https://openalex.org/A5085029096",
+        "https://openalex.org/A5072803749"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3093381001",
+      "year": 2020,
+      "title": "T1-Positive Mn2+-Doped Multi-Stimuli Responsive poly(L-DOPA) Nanoparticles for Photothermal and Photodynamic Combination Cancer Therapy",
+      "doi": "https://doi.org/10.3390/biomedicines8100417",
+      "venue": "Biomedicines",
+      "co_author_ids": [
+        "https://openalex.org/A5022690335",
+        "https://openalex.org/A5000379559",
+        "https://openalex.org/A5052464008",
+        "https://openalex.org/A5042100124",
+        "https://openalex.org/A5080095186"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2929385389",
+      "year": 2019,
+      "title": "Safety Evaluation of Paclitaxel-Eluting Biliary Metal Stent with Sodium Caprate in Porcine Biliary Tract",
+      "doi": "https://doi.org/10.5009/gnl18454",
+      "venue": "Gut and Liver",
+      "co_author_ids": [
+        "https://openalex.org/A5025219406",
+        "https://openalex.org/A5076820793",
+        "https://openalex.org/A5072803749",
+        "https://openalex.org/A5067328906",
+        "https://openalex.org/A5074471138"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2227446639",
+      "year": 2016,
+      "title": "Enhanced conjugation stability and blood circulation time of macromolecular gadolinium-DTPA contrast agent",
+      "doi": "https://doi.org/10.1016/j.msec.2016.01.008",
+      "venue": "Materials Science and Engineering C",
+      "co_author_ids": [
+        "https://openalex.org/A5052029602",
+        "https://openalex.org/A5067328906",
+        "https://openalex.org/A5008782184",
+        "https://openalex.org/A5056376298",
+        "https://openalex.org/A5112483953",
+        "https://openalex.org/A5075061660",
+        "https://openalex.org/A5112599360"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2778631507",
+      "year": 2017,
+      "title": "Prevention of tracheal inflammation and fibrosis using nitinol stent coated with doxycycline",
+      "doi": "https://doi.org/10.1002/lary.27028",
+      "venue": "The Laryngoscope",
+      "co_author_ids": [
+        "https://openalex.org/A5055385392",
+        "https://openalex.org/A5025181344",
+        "https://openalex.org/A5100462865",
+        "https://openalex.org/A5101634566",
+        "https://openalex.org/A5042826784"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4290989580",
+      "year": 2022,
+      "title": "Anti-multiple myeloma potential of resynthesized belinostat derivatives: an experimental study on cytotoxic activity, drug combination, and docking studies",
+      "doi": "https://doi.org/10.1039/d2ra01969h",
+      "venue": "RSC Advances",
+      "co_author_ids": [
+        "https://openalex.org/A5027387390",
+        "https://openalex.org/A5048216686",
+        "https://openalex.org/A5100658917",
+        "https://openalex.org/A5077807093",
+        "https://openalex.org/A5006085063",
+        "https://openalex.org/A5078615245",
+        "https://openalex.org/A5022604421",
+        "https://openalex.org/A5064657974",
+        "https://openalex.org/A5024433704",
+        "https://openalex.org/A5017936915",
+        "https://openalex.org/A5121527869"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4387630748",
+      "year": 2023,
+      "title": "Facile synthesis of multi-stimuli responsive biocompatible trimethyl chitosan-based nanogel as potential nanocarrier for photothermal chemotherapy",
+      "doi": "https://doi.org/10.1016/j.scp.2023.101290",
+      "venue": "Sustainable Chemistry and Pharmacy",
+      "co_author_ids": [
+        "https://openalex.org/A5079783706",
+        "https://openalex.org/A5044550703",
+        "https://openalex.org/A5061019019",
+        "https://openalex.org/A5053010588",
+        "https://openalex.org/A5112419946",
+        "https://openalex.org/A5052029602"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4413138024",
+      "year": 2025,
+      "title": "Cellular changes in an in vitro neural circuit system under simulated microgravity",
+      "doi": "https://doi.org/10.1016/j.actbio.2025.08.023",
+      "venue": "Acta Biomaterialia",
+      "co_author_ids": [
+        "https://openalex.org/A5060729105",
+        "https://openalex.org/A5100607746",
+        "https://openalex.org/A5101314641",
+        "https://openalex.org/A5108906866",
+        "https://openalex.org/A5029641606",
+        "https://openalex.org/A5076965588",
+        "https://openalex.org/A5075061660",
+        "https://openalex.org/A5109342497",
+        "https://openalex.org/A5108405380",
+        "https://openalex.org/A5090977989",
+        "https://openalex.org/A5027658078"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4394821614",
+      "year": 2024,
+      "title": "The Induction of Combined Hyperthermal Ablation Effect of Irreversible Electroporation with Polydopamine Nanoparticle-Coated Electrodes",
+      "doi": "https://doi.org/10.3390/ijms25084317",
+      "venue": "International Journal of Molecular Sciences",
+      "co_author_ids": [
+        "https://openalex.org/A5102649056",
+        "https://openalex.org/A5042100124",
+        "https://openalex.org/A5052029602",
+        "https://openalex.org/A5041020388",
+        "https://openalex.org/A5086734944",
+        "https://openalex.org/A5076820793",
+        "https://openalex.org/A5090977989"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4409535635",
+      "year": 2025,
+      "title": "A Scoring Model Using Multi-Metabolites Based on Untargeted Metabolomics for Assessing Dyslipidemia in Korean Individuals with Obesity",
+      "doi": "https://doi.org/10.3390/metabo15040279",
+      "venue": "Metabolites",
+      "co_author_ids": [
+        "https://openalex.org/A5090977989"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2013150522",
+      "year": 2013,
+      "title": "rhEGF-containing thermosensitive and mucoadhesive polymeric sol–gel for endoscopic treatment of gastric ulcer and bleeding",
+      "doi": "https://doi.org/10.1177/0885328213499948",
+      "venue": "Journal of Biomaterials Applications",
+      "co_author_ids": [
+        "https://openalex.org/A5053188549",
+        "https://openalex.org/A5043141932",
+        "https://openalex.org/A5054404752",
+        "https://openalex.org/A5006370183",
+        "https://openalex.org/A5087822868",
+        "https://openalex.org/A5063446251",
+        "https://openalex.org/A5072803749"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2967054971",
+      "year": 2019,
+      "title": "Doxycycline-Eluting Core-Shell Type Nanofiber-Covered Trachea Stent for Inhibition of Cellular Metalloproteinase and Its Related Fibrotic Stenosis",
+      "doi": "https://doi.org/10.3390/pharmaceutics11080421",
+      "venue": "Pharmaceutics",
+      "co_author_ids": [
+        "https://openalex.org/A5000379559",
+        "https://openalex.org/A5035057550",
+        "https://openalex.org/A5042100124",
+        "https://openalex.org/A5100335492",
+        "https://openalex.org/A5052510031",
+        "https://openalex.org/A5128208756"
+      ]
+    },
+    {
       "id": "https://openalex.org/W2079945583",
       "year": 2012,
       "title": "Inclusion complex effect on the bioavailability of clotrimazole from poloxamer-based solid suppository",
@@ -4982,6 +5021,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W3009427308",
+      "year": 2020,
+      "title": "Effect of expanding nanocellulose sponge on nasal mucosal defects in an animal model",
+      "doi": "https://doi.org/10.1093/rb/rbz054",
+      "venue": "Regenerative Biomaterials",
+      "co_author_ids": [
+        "https://openalex.org/A5100359904",
+        "https://openalex.org/A5042185698",
+        "https://openalex.org/A5039008388",
+        "https://openalex.org/A5052296256",
+        "https://openalex.org/A5101634566",
+        "https://openalex.org/A5080095186",
+        "https://openalex.org/A5055385392"
+      ]
+    },
+    {
       "id": "https://openalex.org/W2751049512",
       "year": 2017,
       "title": "Calcium-Triggered Pulsatile Delivery of Parathyroid Hormone from Microbeads for Osteoporosis Treatment",
@@ -4992,6 +5047,67 @@
         "https://openalex.org/A5075034585",
         "https://openalex.org/A5052029602",
         "https://openalex.org/A5101949861"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W142941425",
+      "year": 2015,
+      "title": "Hemostatic action of EGF-endospray on mucosectomy-induced ulcer bleeding animal models",
+      "doi": "https://doi.org/10.3233/bme-141236",
+      "venue": "Bio-Medical Materials and Engineering",
+      "co_author_ids": [
+        "https://openalex.org/A5011304851",
+        "https://openalex.org/A5053188549",
+        "https://openalex.org/A5100776690",
+        "https://openalex.org/A5072803749"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2006717766",
+      "year": 2006,
+      "title": "A Simple HPLC Method for the Determination of Cyclosporin A in Human Whole Blood",
+      "doi": "https://doi.org/10.1080/10826070500452010",
+      "venue": "Journal of Liquid Chromatography & Related Technologies",
+      "co_author_ids": [
+        "https://openalex.org/A5009662294",
+        "https://openalex.org/A5078895940",
+        "https://openalex.org/A5012894904",
+        "https://openalex.org/A5091547688"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1984855966",
+      "year": 2012,
+      "title": "Investigation into the Efficacy of Val-SN-38, a Valine-Ester Prodrug of the Anti-Cancer Agent SN-38",
+      "doi": "https://doi.org/10.4062/biomolther.2012.20.3.326",
+      "venue": "Biomolecules & Therapeutics",
+      "co_author_ids": [
+        "https://openalex.org/A5112242788",
+        "https://openalex.org/A5028334345",
+        "https://openalex.org/A5091547688",
+        "https://openalex.org/A5039386992"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3186147107",
+      "year": 2021,
+      "title": "Retinoic acid‐conjugated chitosan/manganese porphyrin ionic‐complex nanoparticles for improved T1 contrast MR imaging of hepatic fibrosis",
+      "doi": "https://doi.org/10.1002/jbm.b.34914",
+      "venue": "Journal of Biomedical Materials Research Part B Applied Biomaterials",
+      "co_author_ids": [
+        "https://openalex.org/A5052510031"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2314280523",
+      "year": 2015,
+      "title": "Recent trend in applications of polymer materials to stents",
+      "doi": "https://doi.org/10.18528/gii150022",
+      "venue": "International Journal of Gastrointestinal Intervention",
+      "co_author_ids": [
+        "https://openalex.org/A5052029602",
+        "https://openalex.org/A5057667001",
+        "https://openalex.org/A5067328906"
       ]
     },
     {
@@ -5029,80 +5145,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4409535635",
-      "year": 2025,
-      "title": "A Scoring Model Using Multi-Metabolites Based on Untargeted Metabolomics for Assessing Dyslipidemia in Korean Individuals with Obesity",
-      "doi": "https://doi.org/10.3390/metabo15040279",
-      "venue": "Metabolites",
-      "co_author_ids": [
-        "https://openalex.org/A5090977989"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4411966593",
-      "year": 2025,
-      "title": "KRAS mutant colon cancer-targeted induction of ferroptosis via photocatalytic activation of BiVO4-embedded silica nano with cascadic downregulation of GPX4/xCT axis",
-      "doi": "https://doi.org/10.1016/j.apsb.2025.06.024",
-      "venue": "Acta Pharmaceutica Sinica B",
-      "co_author_ids": [
-        "https://openalex.org/A5052510031",
-        "https://openalex.org/A5052029602",
-        "https://openalex.org/A5060729105",
-        "https://openalex.org/A5056376298"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2046556369",
-      "year": 2013,
-      "title": "Rabbit gastric ulcer models: comparison and evaluation of acetic acid-induced ulcer and mucosectomy-induced ulcer",
-      "doi": "https://doi.org/10.5625/lar.2013.29.2.96",
-      "venue": "Laboratory Animal Research",
-      "co_author_ids": [
-        "https://openalex.org/A5053188549",
-        "https://openalex.org/A5072803749"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2967054971",
-      "year": 2019,
-      "title": "Doxycycline-Eluting Core-Shell Type Nanofiber-Covered Trachea Stent for Inhibition of Cellular Metalloproteinase and Its Related Fibrotic Stenosis",
-      "doi": "https://doi.org/10.3390/pharmaceutics11080421",
-      "venue": "Pharmaceutics",
-      "co_author_ids": [
-        "https://openalex.org/A5000379559",
-        "https://openalex.org/A5035057550",
-        "https://openalex.org/A5042100124",
-        "https://openalex.org/A5100335492",
-        "https://openalex.org/A5052510031",
-        "https://openalex.org/A5128208756"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W1984855966",
-      "year": 2012,
-      "title": "Investigation into the Efficacy of Val-SN-38, a Valine-Ester Prodrug of the Anti-Cancer Agent SN-38",
-      "doi": "https://doi.org/10.4062/biomolther.2012.20.3.326",
-      "venue": "Biomolecules & Therapeutics",
-      "co_author_ids": [
-        "https://openalex.org/A5112242788",
-        "https://openalex.org/A5028334345",
-        "https://openalex.org/A5091547688",
-        "https://openalex.org/A5039386992"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2314280523",
-      "year": 2015,
-      "title": "Recent trend in applications of polymer materials to stents",
-      "doi": "https://doi.org/10.18528/gii150022",
-      "venue": "International Journal of Gastrointestinal Intervention",
-      "co_author_ids": [
-        "https://openalex.org/A5052029602",
-        "https://openalex.org/A5057667001",
-        "https://openalex.org/A5067328906"
-      ]
-    },
-    {
       "id": "https://openalex.org/W2744779623",
       "year": 2017,
       "title": "Current drugs, targets, and drug delivery systems for the treatment of dyslipidemia",
@@ -5113,48 +5155,41 @@
       ]
     },
     {
-      "id": "https://openalex.org/W2013150522",
-      "year": 2013,
-      "title": "rhEGF-containing thermosensitive and mucoadhesive polymeric sol–gel for endoscopic treatment of gastric ulcer and bleeding",
-      "doi": "https://doi.org/10.1177/0885328213499948",
-      "venue": "Journal of Biomaterials Applications",
+      "id": "https://openalex.org/W2049820231",
+      "year": 2010,
+      "title": "The Functional Behaviors of Cosurfactant in Design of Self-nanoemulsifying Drug Delivery Systems",
+      "doi": "https://doi.org/10.4333/kps.2010.40.5.263",
+      "venue": "Journal of Pharmaceutical Investigation",
       "co_author_ids": [
-        "https://openalex.org/A5053188549",
-        "https://openalex.org/A5043141932",
-        "https://openalex.org/A5054404752",
-        "https://openalex.org/A5006370183",
-        "https://openalex.org/A5087822868",
-        "https://openalex.org/A5063446251",
+        "https://openalex.org/A5112499147"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2766495947",
+      "year": 2017,
+      "title": "Fabrication of Eudragit polymeric nanoparticles using ultrasonic nebulization method for enhanced oral absorption of megestrol acetate",
+      "doi": "https://doi.org/10.1080/10837450.2017.1400049",
+      "venue": "Pharmaceutical Development and Technology",
+      "co_author_ids": [
+        "https://openalex.org/A5049687002",
+        "https://openalex.org/A5031727005",
+        "https://openalex.org/A5100374569",
         "https://openalex.org/A5072803749"
       ]
     },
     {
-      "id": "https://openalex.org/W3009427308",
-      "year": 2020,
-      "title": "Effect of expanding nanocellulose sponge on nasal mucosal defects in an animal model",
-      "doi": "https://doi.org/10.1093/rb/rbz054",
-      "venue": "Regenerative Biomaterials",
+      "id": "https://openalex.org/W4403536337",
+      "year": 2024,
+      "title": "Transcriptomic analysis of embryonic mouse hypothalamic N38 cells exposed to high-energy protons and/or simulated microgravity",
+      "doi": "https://doi.org/10.1016/j.heliyon.2024.e39533",
+      "venue": "Heliyon",
       "co_author_ids": [
-        "https://openalex.org/A5100359904",
-        "https://openalex.org/A5042185698",
-        "https://openalex.org/A5039008388",
-        "https://openalex.org/A5052296256",
-        "https://openalex.org/A5101634566",
-        "https://openalex.org/A5080095186",
-        "https://openalex.org/A5055385392"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2006717766",
-      "year": 2006,
-      "title": "A Simple HPLC Method for the Determination of Cyclosporin A in Human Whole Blood",
-      "doi": "https://doi.org/10.1080/10826070500452010",
-      "venue": "Journal of Liquid Chromatography & Related Technologies",
-      "co_author_ids": [
-        "https://openalex.org/A5009662294",
-        "https://openalex.org/A5078895940",
-        "https://openalex.org/A5012894904",
-        "https://openalex.org/A5091547688"
+        "https://openalex.org/A5050868678",
+        "https://openalex.org/A5059446452",
+        "https://openalex.org/A5074836679",
+        "https://openalex.org/A5069836237",
+        "https://openalex.org/A5101431040",
+        "https://openalex.org/A5090977989"
       ]
     },
     {
@@ -5173,59 +5208,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4413271926",
-      "year": 2025,
-      "title": "Cholesterol-Conjugated Polyion Complex Nanoparticles for Combination Delivery of Hydrophobic Paclitaxel and Hydrophilic miR-34a for Colon Cancer Therapy",
-      "doi": "https://doi.org/10.3390/ijms26167965",
-      "venue": "International Journal of Molecular Sciences",
-      "co_author_ids": [
-        "https://openalex.org/A5085277476",
-        "https://openalex.org/A5090977989",
-        "https://openalex.org/A5051742735",
-        "https://openalex.org/A5041020388",
-        "https://openalex.org/A5086734944",
-        "https://openalex.org/A5044987510",
-        "https://openalex.org/A5076820793",
-        "https://openalex.org/A5101949860"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2049820231",
-      "year": 2010,
-      "title": "The Functional Behaviors of Cosurfactant in Design of Self-nanoemulsifying Drug Delivery Systems",
-      "doi": "https://doi.org/10.4333/kps.2010.40.5.263",
-      "venue": "Journal of Pharmaceutical Investigation",
-      "co_author_ids": [
-        "https://openalex.org/A5112499147"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W142941425",
-      "year": 2015,
-      "title": "Hemostatic action of EGF-endospray on mucosectomy-induced ulcer bleeding animal models",
-      "doi": "https://doi.org/10.3233/bme-141236",
-      "venue": "Bio-Medical Materials and Engineering",
-      "co_author_ids": [
-        "https://openalex.org/A5011304851",
-        "https://openalex.org/A5053188549",
-        "https://openalex.org/A5100776690",
-        "https://openalex.org/A5072803749"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2766495947",
-      "year": 2017,
-      "title": "Fabrication of Eudragit polymeric nanoparticles using ultrasonic nebulization method for enhanced oral absorption of megestrol acetate",
-      "doi": "https://doi.org/10.1080/10837450.2017.1400049",
-      "venue": "Pharmaceutical Development and Technology",
-      "co_author_ids": [
-        "https://openalex.org/A5049687002",
-        "https://openalex.org/A5031727005",
-        "https://openalex.org/A5100374569",
-        "https://openalex.org/A5072803749"
-      ]
-    },
-    {
       "id": "https://openalex.org/W3088862467",
       "year": 2020,
       "title": "Nrf2/HO-1-inductive Preventive Effect of 3,5-dicaffeoylquinic Acid, Antioxidant Compound from Green Coffee Beans, on Dimethylnitrosamine-induced Liver Fibrosis in Rats",
@@ -5235,20 +5217,6 @@
         "https://openalex.org/A5080578479",
         "https://openalex.org/A5013326948",
         "https://openalex.org/A5048790280"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4403536337",
-      "year": 2024,
-      "title": "Transcriptomic analysis of embryonic mouse hypothalamic N38 cells exposed to high-energy protons and/or simulated microgravity",
-      "doi": "https://doi.org/10.1016/j.heliyon.2024.e39533",
-      "venue": "Heliyon",
-      "co_author_ids": [
-        "https://openalex.org/A5050868678",
-        "https://openalex.org/A5059446452",
-        "https://openalex.org/A5074836679",
-        "https://openalex.org/A5101431040",
-        "https://openalex.org/A5090977989"
       ]
     },
     {
@@ -5336,9 +5304,10 @@
       "co_author_ids": [
         "https://openalex.org/A5063796292",
         "https://openalex.org/A5076965588",
+        "https://openalex.org/A5001773000",
         "https://openalex.org/A5015062816",
         "https://openalex.org/A5078506216",
-        "https://openalex.org/A5036197835",
+        "https://openalex.org/A5011457874",
         "https://openalex.org/A5042950353",
         "https://openalex.org/A5066216202",
         "https://openalex.org/A5017647161",
@@ -5384,7 +5353,7 @@
       "co_author_ids": [
         "https://openalex.org/A5069836237",
         "https://openalex.org/A5085277476",
-        "https://openalex.org/A5139108936",
+        "https://openalex.org/A5090977989",
         "https://openalex.org/A5052029602",
         "https://openalex.org/A5027658078"
       ]
@@ -5485,7 +5454,7 @@
         },
         {
           "name": "Gallbladder and Bile Duct Disorders",
-          "weight": 48
+          "weight": 49
         },
         {
           "name": "Liver physiology and pathology",

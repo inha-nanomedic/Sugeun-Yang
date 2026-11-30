@@ -1,6 +1,6 @@
 {
-  "total_citations": 4640,
-  "y5_citations": 2690,
+  "total_citations": 4649,
+  "y5_citations": 2695,
   "h_index": 36,
   "y5_h_index": 26,
   "i10_index": 75,
@@ -12,18 +12,18 @@
     "2012": 108,
     "2013": 136,
     "2014": 172,
-    "2015": 162,
+    "2015": 163,
     "2016": 157,
     "2017": 195,
     "2018": 186,
     "2019": 224,
-    "2020": 314,
+    "2020": 315,
     "2021": 339,
     "2022": 412,
     "2023": 423,
     "2024": 533,
-    "2025": 548,
-    "2026": 431
+    "2025": 547,
+    "2026": 437
   },
   "articles": [
     {
@@ -33,7 +33,7 @@
       "authors": "R Baskaran, J Lee, SG Yang",
       "publication": "Biomaterials research 22 (1), 25, 2018",
       "cited_by": {
-        "value": 696,
+        "value": 698,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11017256731585924847",
         "serpapi_link": "https://serpapi.com/search.json?cites=11017256731585924847&engine=google_scholar&hl=en",
         "cites_id": "11017256731585924847"
@@ -173,7 +173,7 @@
       "authors": "M Kim, SG Yang, JM Kim, JW Lee, YS Kim, JI Lee",
       "publication": "International journal of molecular medicine 30 (3), 473-479, 2012",
       "cited_by": {
-        "value": 118,
+        "value": 119,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14668852102543819973",
         "serpapi_link": "https://serpapi.com/search.json?cites=14668852102543819973&engine=google_scholar&hl=en",
         "cites_id": "14668852102543819973"
@@ -307,7 +307,7 @@
       "year": "2015"
     }
   ],
-  "fetched_at": "2026-11-23T21:01:07.135772+00:00",
+  "fetched_at": "2026-11-30T22:12:42.847226+00:00",
   "source": "SerpAPI \u00b7 google_scholar_author",
   "pub_count": 99
 }
