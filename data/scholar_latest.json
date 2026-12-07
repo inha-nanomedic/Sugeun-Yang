@@ -1,6 +1,6 @@
 {
-  "total_citations": 4649,
-  "y5_citations": 2695,
+  "total_citations": 4658,
+  "y5_citations": 2704,
   "h_index": 36,
   "y5_h_index": 26,
   "i10_index": 75,
@@ -18,12 +18,12 @@
     "2018": 186,
     "2019": 224,
     "2020": 315,
-    "2021": 339,
+    "2021": 340,
     "2022": 412,
     "2023": 423,
     "2024": 533,
-    "2025": 547,
-    "2026": 437
+    "2025": 548,
+    "2026": 444
   },
   "articles": [
     {
@@ -33,7 +33,7 @@
       "authors": "R Baskaran, J Lee, SG Yang",
       "publication": "Biomaterials research 22 (1), 25, 2018",
       "cited_by": {
-        "value": 698,
+        "value": 700,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11017256731585924847",
         "serpapi_link": "https://serpapi.com/search.json?cites=11017256731585924847&engine=google_scholar&hl=en",
         "cites_id": "11017256731585924847"
@@ -117,7 +117,7 @@
       "authors": "HP Nguyen, PH Tran, KS Kim, SG Yang",
       "publication": "npj Microgravity 7 (1), 44, 2021",
       "cited_by": {
-        "value": 154,
+        "value": 156,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15700195494764375335",
         "serpapi_link": "https://serpapi.com/search.json?cites=15700195494764375335&engine=google_scholar&hl=en",
         "cites_id": "15700195494764375335"
@@ -153,6 +153,20 @@
       "year": "2009"
     },
     {
+      "title": "Silymarin suppresses hepatic stellate cell activation in a dietary rat model of non-alcoholic steatohepatitis: analysis of isolated hepatic stellate cells",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=X1B7JX8AAAAJ&citation_for_view=X1B7JX8AAAAJ:Wp0gIr-vW9MC",
+      "citation_id": "X1B7JX8AAAAJ:Wp0gIr-vW9MC",
+      "authors": "M Kim, SG Yang, JM Kim, JW Lee, YS Kim, JI Lee",
+      "publication": "International journal of molecular medicine 30 (3), 473-479, 2012",
+      "cited_by": {
+        "value": 120,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14668852102543819973",
+        "serpapi_link": "https://serpapi.com/search.json?cites=14668852102543819973&engine=google_scholar&hl=en",
+        "cites_id": "14668852102543819973"
+      },
+      "year": "2012"
+    },
+    {
       "title": "Design and clinical developments of aptamer-drug conjugates for targeted cancer therapy",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=X1B7JX8AAAAJ&citation_for_view=X1B7JX8AAAAJ:SeFeTyx0c_EC",
       "citation_id": "X1B7JX8AAAAJ:SeFeTyx0c_EC",
@@ -165,20 +179,6 @@
         "cites_id": "4016965207215915602"
       },
       "year": "2021"
-    },
-    {
-      "title": "Silymarin suppresses hepatic stellate cell activation in a dietary rat model of non-alcoholic steatohepatitis: analysis of isolated hepatic stellate cells",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=X1B7JX8AAAAJ&citation_for_view=X1B7JX8AAAAJ:Wp0gIr-vW9MC",
-      "citation_id": "X1B7JX8AAAAJ:Wp0gIr-vW9MC",
-      "authors": "M Kim, SG Yang, JM Kim, JW Lee, YS Kim, JI Lee",
-      "publication": "International journal of molecular medicine 30 (3), 473-479, 2012",
-      "cited_by": {
-        "value": 119,
-        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14668852102543819973",
-        "serpapi_link": "https://serpapi.com/search.json?cites=14668852102543819973&engine=google_scholar&hl=en",
-        "cites_id": "14668852102543819973"
-      },
-      "year": "2012"
     },
     {
       "title": "An acetylated polysaccharide-PTFE membrane-covered stent for the delivery of gemcitabine for treatment of gastrointestinal cancer and related stenosis",
@@ -229,7 +229,7 @@
       "authors": "S Lee, T Eom, MK Kim, SG Yang, BS Shim",
       "publication": "Electrochimica Acta 313, 79-90, 2019",
       "cited_by": {
-        "value": 79,
+        "value": 80,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2704977120617069866",
         "serpapi_link": "https://serpapi.com/search.json?cites=2704977120617069866&engine=google_scholar&hl=en",
         "cites_id": "2704977120617069866"
@@ -243,7 +243,7 @@
       "authors": "J Yang, J Feng, S Yang, Y Xu, Z Shen",
       "publication": "Small 19 (49), 2302856, 2023",
       "cited_by": {
-        "value": 77,
+        "value": 79,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7474365134918622444",
         "serpapi_link": "https://serpapi.com/search.json?cites=7474365134918622444&engine=google_scholar&hl=en",
         "cites_id": "7474365134918622444"
@@ -307,7 +307,7 @@
       "year": "2015"
     }
   ],
-  "fetched_at": "2026-11-30T22:12:42.847226+00:00",
+  "fetched_at": "2026-12-07T22:39:05.230315+00:00",
   "source": "SerpAPI \u00b7 google_scholar_author",
   "pub_count": 99
 }
