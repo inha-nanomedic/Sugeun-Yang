@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T22:39:04.186341+00:00",
+  "fetched_at": "2026-12-15T06:22:57.203735+00:00",
   "person": {
     "openalex_id": "A5042254280",
     "name": "Su-Geun Yang",
@@ -154,8 +154,7 @@
       "first_year": 2015,
       "last_year": 2022,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -203,8 +202,7 @@
       "first_year": 2018,
       "last_year": 2020,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -217,8 +215,7 @@
       "last_year": 2018,
       "institution_ids": [
         "https://openalex.org/I139264467",
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -256,8 +253,7 @@
       "first_year": 2016,
       "last_year": 2022,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -332,7 +328,6 @@
       "first_year": 2013,
       "last_year": 2015,
       "institution_ids": [
-        "https://openalex.org/I191879574",
         "https://openalex.org/I4210153373"
       ],
       "is_external": false
@@ -490,8 +485,7 @@
       "first_year": 2016,
       "last_year": 2021,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -656,8 +650,7 @@
       "institution_ids": [
         "https://openalex.org/I191879574",
         "https://openalex.org/I193775966",
-        "https://openalex.org/I4210144108",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I4210144108"
       ],
       "is_external": false
     },
@@ -756,8 +749,7 @@
       "first_year": 2014,
       "last_year": 2017,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -805,8 +797,7 @@
       "first_year": 2017,
       "last_year": 2020,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -988,7 +979,8 @@
       "first_year": 2015,
       "last_year": 2015,
       "institution_ids": [
-        "https://openalex.org/I191879574"
+        "https://openalex.org/I191879574",
+        "https://openalex.org/I4210153373"
       ],
       "is_external": false
     },
@@ -1262,8 +1254,7 @@
       "first_year": 2017,
       "last_year": 2020,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -1481,24 +1472,24 @@
       "is_external": true
     },
     {
-      "id": "https://openalex.org/A5088811678",
-      "name": "Daeho Park",
-      "orcid": "https://orcid.org/0000-0002-2824-490X",
-      "papers": 1,
-      "first_year": 2023,
-      "last_year": 2023,
-      "institution_ids": [
-        "https://openalex.org/I39534123"
-      ],
-      "is_external": true
-    },
-    {
       "id": "https://openalex.org/A5128434767",
       "name": "Daeho Park",
       "orcid": "https://orcid.org/0000-0002-2824-490X",
       "papers": 1,
       "first_year": 2026,
       "last_year": 2026,
+      "institution_ids": [
+        "https://openalex.org/I39534123"
+      ],
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/A5088811678",
+      "name": "Daeho Park",
+      "orcid": "https://orcid.org/0000-0002-2824-490X",
+      "papers": 1,
+      "first_year": 2023,
+      "last_year": 2023,
       "institution_ids": [
         "https://openalex.org/I39534123"
       ],
@@ -1791,7 +1782,6 @@
       "first_year": 2013,
       "last_year": 2013,
       "institution_ids": [
-        "https://openalex.org/I191879574",
         "https://openalex.org/I4210153373"
       ],
       "is_external": false
@@ -1937,7 +1927,6 @@
       "first_year": 2026,
       "last_year": 2026,
       "institution_ids": [
-        "https://openalex.org/I191879574",
         "https://openalex.org/I4210153373"
       ],
       "is_external": false
@@ -1963,8 +1952,7 @@
       "first_year": 2020,
       "last_year": 2020,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -1988,8 +1976,7 @@
       "first_year": 2017,
       "last_year": 2017,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -2025,7 +2012,6 @@
       "first_year": 2022,
       "last_year": 2022,
       "institution_ids": [
-        "https://openalex.org/I193775966",
         "https://openalex.org/I4400600942"
       ],
       "is_external": true
@@ -2038,8 +2024,7 @@
       "first_year": 2020,
       "last_year": 2020,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -2122,8 +2107,7 @@
       "first_year": 2012,
       "last_year": 2012,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -2147,8 +2131,7 @@
       "first_year": 2017,
       "last_year": 2017,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -2184,7 +2167,6 @@
       "first_year": 2014,
       "last_year": 2014,
       "institution_ids": [
-        "https://openalex.org/I191879574",
         "https://openalex.org/I4210153373"
       ],
       "is_external": false
@@ -2197,8 +2179,7 @@
       "first_year": 2012,
       "last_year": 2012,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -2234,8 +2215,7 @@
       "first_year": 2012,
       "last_year": 2012,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -2281,8 +2261,7 @@
       "first_year": 2017,
       "last_year": 2017,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -2331,7 +2310,6 @@
       "first_year": 2022,
       "last_year": 2022,
       "institution_ids": [
-        "https://openalex.org/I193775966",
         "https://openalex.org/I4400600942"
       ],
       "is_external": true
@@ -2465,10 +2443,8 @@
       "papers": 1,
       "first_year": 2012,
       "last_year": 2012,
-      "institution_ids": [
-        "https://openalex.org/I191879574"
-      ],
-      "is_external": false
+      "institution_ids": [],
+      "is_external": true
     },
     {
       "id": "https://openalex.org/A5071651766",
@@ -2502,8 +2478,7 @@
       "first_year": 2020,
       "last_year": 2020,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -2515,7 +2490,6 @@
       "first_year": 2016,
       "last_year": 2016,
       "institution_ids": [
-        "https://openalex.org/I191879574",
         "https://openalex.org/I4210153373"
       ],
       "is_external": false
@@ -2607,8 +2581,7 @@
       "first_year": 2015,
       "last_year": 2015,
       "institution_ids": [
-        "https://openalex.org/I180585399",
-        "https://openalex.org/I19820366"
+        "https://openalex.org/I180585399"
       ],
       "is_external": true
     },
@@ -3474,8 +3447,7 @@
       "first_year": 2012,
       "last_year": 2012,
       "institution_ids": [
-        "https://openalex.org/I191879574",
-        "https://openalex.org/I4210153373"
+        "https://openalex.org/I191879574"
       ],
       "is_external": false
     },
@@ -3569,7 +3541,7 @@
       "name": "Inha University",
       "country": "KR",
       "type": "education",
-      "papers": 199,
+      "papers": 184,
       "is_external": false
     },
     {
@@ -3581,20 +3553,20 @@
       "is_external": true
     },
     {
-      "id": "https://openalex.org/I4210153373",
-      "name": "Inha University Hospital",
-      "country": "KR",
-      "type": "healthcare",
-      "papers": 69,
-      "is_external": false
-    },
-    {
       "id": "https://openalex.org/I139264467",
       "name": "Seoul National University",
       "country": "KR",
       "type": "education",
       "papers": 42,
       "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I4210153373",
+      "name": "Inha University Hospital",
+      "country": "KR",
+      "type": "healthcare",
+      "papers": 40,
+      "is_external": false
     },
     {
       "id": "https://openalex.org/I4210103346",
@@ -3633,7 +3605,7 @@
       "name": "Chinese Academy of Sciences",
       "country": "CN",
       "type": "government",
-      "papers": 17,
+      "papers": 16,
       "is_external": true
     },
     {
@@ -3645,19 +3617,19 @@
       "is_external": true
     },
     {
-      "id": "https://openalex.org/I193775966",
-      "name": "Yonsei University",
-      "country": "KR",
-      "type": "education",
-      "papers": 12,
-      "is_external": true
-    },
-    {
       "id": "https://openalex.org/I108108428",
       "name": "Thammasat University",
       "country": "TH",
       "type": "education",
       "papers": 12,
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I193775966",
+      "name": "Yonsei University",
+      "country": "KR",
+      "type": "education",
+      "papers": 10,
       "is_external": true
     },
     {
@@ -3693,22 +3665,6 @@
       "is_external": true
     },
     {
-      "id": "https://openalex.org/I4405269321",
-      "name": "Graduate University of Science and Technology",
-      "country": "VN",
-      "type": "education",
-      "papers": 4,
-      "is_external": true
-    },
-    {
-      "id": "https://openalex.org/I70349855",
-      "name": "Vietnam Academy of Science and Technology",
-      "country": "VN",
-      "type": "government",
-      "papers": 4,
-      "is_external": true
-    },
-    {
       "id": "https://openalex.org/I69094615",
       "name": "Universidad San Francisco de Quito",
       "country": "EC",
@@ -3721,6 +3677,22 @@
       "name": "Daegu Gyeongbuk Institute of Science and Technology",
       "country": "KR",
       "type": "education",
+      "papers": 4,
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I4405269321",
+      "name": "Graduate University of Science and Technology",
+      "country": "VN",
+      "type": "education",
+      "papers": 4,
+      "is_external": true
+    },
+    {
+      "id": "https://openalex.org/I70349855",
+      "name": "Vietnam Academy of Science and Technology",
+      "country": "VN",
+      "type": "government",
       "papers": 4,
       "is_external": true
     },
@@ -4038,8 +4010,8 @@
     }
   ],
   "country_counts": {
-    "KR": 429,
-    "CN": 141,
+    "KR": 383,
+    "CN": 140,
     "TH": 32,
     "VN": 28,
     "EC": 4,
@@ -4419,6 +4391,30 @@
       ]
     },
     {
+      "id": "https://openalex.org/W7134229519",
+      "year": 2026,
+      "title": "Cereblon (CRBN) inhibits prostate cancer metastasis by negatively regulating 6-phosphogluconate dehydrogenase (6PGD)",
+      "doi": "https://doi.org/10.1038/s41388-026-03717-9",
+      "venue": "Oncogene",
+      "co_author_ids": [
+        "https://openalex.org/A5063796292",
+        "https://openalex.org/A5076965588",
+        "https://openalex.org/A5001773000",
+        "https://openalex.org/A5078506216",
+        "https://openalex.org/A5011457874",
+        "https://openalex.org/A5042950353",
+        "https://openalex.org/A5066216202",
+        "https://openalex.org/A5039621912",
+        "https://openalex.org/A5128434767",
+        "https://openalex.org/A5128395556",
+        "https://openalex.org/A5128508650",
+        "https://openalex.org/A5077899911",
+        "https://openalex.org/A5017647161",
+        "https://openalex.org/A5100673990",
+        "https://openalex.org/A5075061660"
+      ]
+    },
+    {
       "id": "https://openalex.org/W2008579070",
       "year": 2010,
       "title": "99mTc-hematoporphyrin linked albumin nanoparticles for lung cancer targeted photodynamic therapy and imaging",
@@ -4464,6 +4460,18 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2945845468",
+      "year": 2019,
+      "title": "NIR-responsive ROS generating core and ROS-triggered 5′-Deoxy-5-fluorocytidine releasing shell structured water-swelling microgel for locoregional combination cancer therapy",
+      "doi": "https://doi.org/10.1016/j.jconrel.2019.05.016",
+      "venue": "Journal of Controlled Release",
+      "co_author_ids": [
+        "https://openalex.org/A5101949860",
+        "https://openalex.org/A5052029602",
+        "https://openalex.org/A5042100124"
+      ]
+    },
+    {
       "id": "https://openalex.org/W4312223600",
       "year": 2022,
       "title": "Improved cancer immunotherapy strategies by nanomedicine",
@@ -4476,18 +4484,6 @@
         "https://openalex.org/A5035108718",
         "https://openalex.org/A5101891722",
         "https://openalex.org/A5056376298"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2945845468",
-      "year": 2019,
-      "title": "NIR-responsive ROS generating core and ROS-triggered 5′-Deoxy-5-fluorocytidine releasing shell structured water-swelling microgel for locoregional combination cancer therapy",
-      "doi": "https://doi.org/10.1016/j.jconrel.2019.05.016",
-      "venue": "Journal of Controlled Release",
-      "co_author_ids": [
-        "https://openalex.org/A5101949860",
-        "https://openalex.org/A5052029602",
-        "https://openalex.org/A5042100124"
       ]
     },
     {
@@ -4711,6 +4707,17 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4312226757",
+      "year": 2022,
+      "title": "Enhanced Therapeutic Potential of Irreversible Electroporation under Combination with Gold-Doped Mesoporous Silica Nanoparticles against EMT-6 Breast Cancer Cells",
+      "doi": "https://doi.org/10.3390/bios13010041",
+      "venue": "Biosensors",
+      "co_author_ids": [
+        "https://openalex.org/A5052510031",
+        "https://openalex.org/A5052029602"
+      ]
+    },
+    {
       "id": "https://openalex.org/W4324278770",
       "year": 2023,
       "title": "Novel histone deacetylase 6 inhibitors using benzimidazole as caps for cancer treatment",
@@ -4727,6 +4734,21 @@
         "https://openalex.org/A5044522095",
         "https://openalex.org/A5068478889",
         "https://openalex.org/A5090977989"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4387630748",
+      "year": 2023,
+      "title": "Facile synthesis of multi-stimuli responsive biocompatible trimethyl chitosan-based nanogel as potential nanocarrier for photothermal chemotherapy",
+      "doi": "https://doi.org/10.1016/j.scp.2023.101290",
+      "venue": "Sustainable Chemistry and Pharmacy",
+      "co_author_ids": [
+        "https://openalex.org/A5079783706",
+        "https://openalex.org/A5044550703",
+        "https://openalex.org/A5061019019",
+        "https://openalex.org/A5053010588",
+        "https://openalex.org/A5112419946",
+        "https://openalex.org/A5052029602"
       ]
     },
     {
@@ -4764,21 +4786,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4387630748",
-      "year": 2023,
-      "title": "Facile synthesis of multi-stimuli responsive biocompatible trimethyl chitosan-based nanogel as potential nanocarrier for photothermal chemotherapy",
-      "doi": "https://doi.org/10.1016/j.scp.2023.101290",
-      "venue": "Sustainable Chemistry and Pharmacy",
-      "co_author_ids": [
-        "https://openalex.org/A5079783706",
-        "https://openalex.org/A5044550703",
-        "https://openalex.org/A5061019019",
-        "https://openalex.org/A5053010588",
-        "https://openalex.org/A5112419946",
-        "https://openalex.org/A5052029602"
-      ]
-    },
-    {
       "id": "https://openalex.org/W4413138024",
       "year": 2025,
       "title": "Cellular changes in an in vitro neural circuit system under simulated microgravity",
@@ -4796,6 +4803,23 @@
         "https://openalex.org/A5108405380",
         "https://openalex.org/A5090977989",
         "https://openalex.org/A5027658078"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4413271926",
+      "year": 2025,
+      "title": "Cholesterol-Conjugated Polyion Complex Nanoparticles for Combination Delivery of Hydrophobic Paclitaxel and Hydrophilic miR-34a for Colon Cancer Therapy",
+      "doi": "https://doi.org/10.3390/ijms26167965",
+      "venue": "International Journal of Molecular Sciences",
+      "co_author_ids": [
+        "https://openalex.org/A5085277476",
+        "https://openalex.org/A5090977989",
+        "https://openalex.org/A5051742735",
+        "https://openalex.org/A5041020388",
+        "https://openalex.org/A5086734944",
+        "https://openalex.org/A5044987510",
+        "https://openalex.org/A5076820793",
+        "https://openalex.org/A5101949860"
       ]
     },
     {
@@ -4835,14 +4859,19 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4312226757",
-      "year": 2022,
-      "title": "Enhanced Therapeutic Potential of Irreversible Electroporation under Combination with Gold-Doped Mesoporous Silica Nanoparticles against EMT-6 Breast Cancer Cells",
-      "doi": "https://doi.org/10.3390/bios13010041",
-      "venue": "Biosensors",
+      "id": "https://openalex.org/W4394821614",
+      "year": 2024,
+      "title": "The Induction of Combined Hyperthermal Ablation Effect of Irreversible Electroporation with Polydopamine Nanoparticle-Coated Electrodes",
+      "doi": "https://doi.org/10.3390/ijms25084317",
+      "venue": "International Journal of Molecular Sciences",
       "co_author_ids": [
-        "https://openalex.org/A5052510031",
-        "https://openalex.org/A5052029602"
+        "https://openalex.org/A5102649056",
+        "https://openalex.org/A5042100124",
+        "https://openalex.org/A5052029602",
+        "https://openalex.org/A5041020388",
+        "https://openalex.org/A5086734944",
+        "https://openalex.org/A5076820793",
+        "https://openalex.org/A5090977989"
       ]
     },
     {
@@ -4873,22 +4902,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4394821614",
-      "year": 2024,
-      "title": "The Induction of Combined Hyperthermal Ablation Effect of Irreversible Electroporation with Polydopamine Nanoparticle-Coated Electrodes",
-      "doi": "https://doi.org/10.3390/ijms25084317",
-      "venue": "International Journal of Molecular Sciences",
-      "co_author_ids": [
-        "https://openalex.org/A5102649056",
-        "https://openalex.org/A5042100124",
-        "https://openalex.org/A5052029602",
-        "https://openalex.org/A5041020388",
-        "https://openalex.org/A5086734944",
-        "https://openalex.org/A5076820793",
-        "https://openalex.org/A5090977989"
-      ]
-    },
-    {
       "id": "https://openalex.org/W4401419630",
       "year": 2024,
       "title": "Enhanced oral bioavailability of megestrol acetate via polymer-hybridized solid lipid nanoparticles using ultrasonic nebulization method",
@@ -4908,6 +4921,17 @@
         "https://openalex.org/A5100699915",
         "https://openalex.org/A5102114218",
         "https://openalex.org/A5082007935",
+        "https://openalex.org/A5072803749"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2046556369",
+      "year": 2013,
+      "title": "Rabbit gastric ulcer models: comparison and evaluation of acetic acid-induced ulcer and mucosectomy-induced ulcer",
+      "doi": "https://doi.org/10.5625/lar.2013.29.2.96",
+      "venue": "Laboratory Animal Research",
+      "co_author_ids": [
+        "https://openalex.org/A5053188549",
         "https://openalex.org/A5072803749"
       ]
     },
@@ -4935,30 +4959,18 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4413271926",
-      "year": 2025,
-      "title": "Cholesterol-Conjugated Polyion Complex Nanoparticles for Combination Delivery of Hydrophobic Paclitaxel and Hydrophilic miR-34a for Colon Cancer Therapy",
-      "doi": "https://doi.org/10.3390/ijms26167965",
-      "venue": "International Journal of Molecular Sciences",
-      "co_author_ids": [
-        "https://openalex.org/A5085277476",
-        "https://openalex.org/A5090977989",
-        "https://openalex.org/A5051742735",
-        "https://openalex.org/A5041020388",
-        "https://openalex.org/A5086734944",
-        "https://openalex.org/A5044987510",
-        "https://openalex.org/A5076820793",
-        "https://openalex.org/A5101949860"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2046556369",
+      "id": "https://openalex.org/W2013150522",
       "year": 2013,
-      "title": "Rabbit gastric ulcer models: comparison and evaluation of acetic acid-induced ulcer and mucosectomy-induced ulcer",
-      "doi": "https://doi.org/10.5625/lar.2013.29.2.96",
-      "venue": "Laboratory Animal Research",
+      "title": "rhEGF-containing thermosensitive and mucoadhesive polymeric sol–gel for endoscopic treatment of gastric ulcer and bleeding",
+      "doi": "https://doi.org/10.1177/0885328213499948",
+      "venue": "Journal of Biomaterials Applications",
       "co_author_ids": [
         "https://openalex.org/A5053188549",
+        "https://openalex.org/A5043141932",
+        "https://openalex.org/A5054404752",
+        "https://openalex.org/A5006370183",
+        "https://openalex.org/A5087822868",
+        "https://openalex.org/A5063446251",
         "https://openalex.org/A5072803749"
       ]
     },
@@ -4973,22 +4985,6 @@
         "https://openalex.org/A5000436607",
         "https://openalex.org/A5048790280",
         "https://openalex.org/A5075061660"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2013150522",
-      "year": 2013,
-      "title": "rhEGF-containing thermosensitive and mucoadhesive polymeric sol–gel for endoscopic treatment of gastric ulcer and bleeding",
-      "doi": "https://doi.org/10.1177/0885328213499948",
-      "venue": "Journal of Biomaterials Applications",
-      "co_author_ids": [
-        "https://openalex.org/A5053188549",
-        "https://openalex.org/A5043141932",
-        "https://openalex.org/A5054404752",
-        "https://openalex.org/A5006370183",
-        "https://openalex.org/A5087822868",
-        "https://openalex.org/A5063446251",
-        "https://openalex.org/A5072803749"
       ]
     },
     {
@@ -5064,6 +5060,22 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4387798494",
+      "year": 2023,
+      "title": "Assessment of Hepatic Lesions After non-Thermal Tumor Ablation by Irreversible Electroporation in a Pig Model",
+      "doi": "https://doi.org/10.1177/15330338221147122",
+      "venue": "Technology in Cancer Research & Treatment",
+      "co_author_ids": [
+        "https://openalex.org/A5102649056",
+        "https://openalex.org/A5042100124",
+        "https://openalex.org/A5052510031",
+        "https://openalex.org/A5052029602",
+        "https://openalex.org/A5069836237",
+        "https://openalex.org/A5059446452",
+        "https://openalex.org/A5076820793"
+      ]
+    },
+    {
       "id": "https://openalex.org/W2006717766",
       "year": 2006,
       "title": "A Simple HPLC Method for the Determination of Cyclosporin A in Human Whole Blood",
@@ -5130,22 +5142,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4387798494",
-      "year": 2023,
-      "title": "Assessment of Hepatic Lesions After non-Thermal Tumor Ablation by Irreversible Electroporation in a Pig Model",
-      "doi": "https://doi.org/10.1177/15330338221147122",
-      "venue": "Technology in Cancer Research & Treatment",
-      "co_author_ids": [
-        "https://openalex.org/A5102649056",
-        "https://openalex.org/A5042100124",
-        "https://openalex.org/A5052510031",
-        "https://openalex.org/A5052029602",
-        "https://openalex.org/A5069836237",
-        "https://openalex.org/A5059446452",
-        "https://openalex.org/A5076820793"
-      ]
-    },
-    {
       "id": "https://openalex.org/W2744779623",
       "year": 2017,
       "title": "Current drugs, targets, and drug delivery systems for the treatment of dyslipidemia",
@@ -5179,21 +5175,6 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4403536337",
-      "year": 2024,
-      "title": "Transcriptomic analysis of embryonic mouse hypothalamic N38 cells exposed to high-energy protons and/or simulated microgravity",
-      "doi": "https://doi.org/10.1016/j.heliyon.2024.e39533",
-      "venue": "Heliyon",
-      "co_author_ids": [
-        "https://openalex.org/A5050868678",
-        "https://openalex.org/A5059446452",
-        "https://openalex.org/A5074836679",
-        "https://openalex.org/A5069836237",
-        "https://openalex.org/A5101431040",
-        "https://openalex.org/A5090977989"
-      ]
-    },
-    {
       "id": "https://openalex.org/W4292239815",
       "year": 2022,
       "title": "Tumor-mediated 4-1BB induces tumor proliferation and metastasis in the colorectal cancer cells",
@@ -5206,6 +5187,21 @@
         "https://openalex.org/A5069089381",
         "https://openalex.org/A5051742735",
         "https://openalex.org/A5070792652"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4403536337",
+      "year": 2024,
+      "title": "Transcriptomic analysis of embryonic mouse hypothalamic N38 cells exposed to high-energy protons and/or simulated microgravity",
+      "doi": "https://doi.org/10.1016/j.heliyon.2024.e39533",
+      "venue": "Heliyon",
+      "co_author_ids": [
+        "https://openalex.org/A5050868678",
+        "https://openalex.org/A5059446452",
+        "https://openalex.org/A5074836679",
+        "https://openalex.org/A5069836237",
+        "https://openalex.org/A5101431040",
+        "https://openalex.org/A5090977989"
       ]
     },
     {
@@ -5318,30 +5314,6 @@
         "https://openalex.org/A5077899911",
         "https://openalex.org/A5088811678",
         "https://openalex.org/A5031635205",
-        "https://openalex.org/A5075061660"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W7134229519",
-      "year": 2026,
-      "title": "Cereblon (CRBN) inhibits prostate cancer metastasis by negatively regulating 6-phosphogluconate dehydrogenase (6PGD)",
-      "doi": "https://doi.org/10.1038/s41388-026-03717-9",
-      "venue": "Oncogene",
-      "co_author_ids": [
-        "https://openalex.org/A5063796292",
-        "https://openalex.org/A5076965588",
-        "https://openalex.org/A5001773000",
-        "https://openalex.org/A5078506216",
-        "https://openalex.org/A5011457874",
-        "https://openalex.org/A5042950353",
-        "https://openalex.org/A5066216202",
-        "https://openalex.org/A5039621912",
-        "https://openalex.org/A5128434767",
-        "https://openalex.org/A5128395556",
-        "https://openalex.org/A5128508650",
-        "https://openalex.org/A5077899911",
-        "https://openalex.org/A5017647161",
-        "https://openalex.org/A5100673990",
         "https://openalex.org/A5075061660"
       ]
     },
